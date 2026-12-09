@@ -367,7 +367,7 @@
         },
         {
             "name": "Progressive BR",
-            "count": 14,
+            "count": 15,
             "category": [
                 "Progressive BR"
             ],
@@ -501,6 +501,15 @@
             "sort-key": "row-2-14"
         },
         {
+            "name": "BR 15.X",
+            "count": 1,
+            "category": [
+                "BR"
+            ],
+            "progression": true,
+            "sort-key": "row-2-15"
+        },
+        {
             "name": "New Rump (Aviation)",
             "count": 1,
             "category": [
@@ -581,7 +590,7 @@
             "sort-key": "row-3-8"
         },
         {
-            "name": "Rumpfreparatur (Aviation)",
+            "name": "Rump Repair (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -591,7 +600,7 @@
             "sort-key": "row-3-9"
         },
         {
-            "name": "IR Tauschkörper (Aviation)",
+            "name": "Chaff (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -656,7 +665,7 @@
             "sort-key": "row-4-4"
         },
         {
-            "name": "Anti-Radar Radiation Missiles (Aviation)",
+            "name": "ARM (Aviation)",
             "count": 1,
             "category": [
                 "Ammo",
@@ -740,11 +749,11 @@
             "sort-key": "row-10-1"
         },
         {
-            "name": "Ejection Trap",
+            "name": "Disable Motor Trap",
             "count": 0,
             "category": [
                 "Traps",
-                "Ejection Trap"
+                "Motor Trap"
             ],
             "trap": true,
             "sort-key": "row-90-0"

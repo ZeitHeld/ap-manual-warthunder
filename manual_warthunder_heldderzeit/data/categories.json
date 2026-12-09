@@ -137,9 +137,9 @@
         "yaml_option": ["complex_vehicles"]
     },
 
-    "Ejection Trap": {
+    "Motor Trap": {
         "hidden": true,
-        "yaml_option": ["ejection_traps"]
+        "yaml_option": ["motor_traps"]
     },
     "Ammo Trap": {
         "hidden": true,

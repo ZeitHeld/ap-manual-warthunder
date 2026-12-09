@@ -503,9 +503,9 @@
             "default": true,
             "group": "Country Options"
         },
-        "ejection_traps":{
-            "display_name": "Ejection Traps",
-            "description": "When receiving an \"Ejection Trap\", you must eject yourself from the current vehicle immediately.",
+        "motor_traps":{
+            "display_name": "Motor Off Traps",
+            "description": "When receiving a \"Motor Off Trap\", you must immediately turn off your current vehicle's motor, wait 5 seconds and then turn it back on again.",
             "type": "Toggle",
             "visibility": [
                 "simple_ui",

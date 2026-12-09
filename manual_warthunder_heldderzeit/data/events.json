@@ -71,75 +71,85 @@
             "requires": "|BR 14.X| OR |Progressive BR:14|",
             "visible": false
         },
+        {
+            "name": "BR15",
+            "requires": "|BR 15.X| OR |Progressive BR:15|",
+            "visible": false
+        },
 
         {
             "name": "Every BR",
-            "requires": "(|BR1| AND |BR2| AND |BR3| AND |BR4| AND |BR5| AND |BR6| AND |BR7| AND |BR8| AND |BR9| AND |BR10| AND |BR11| AND |BR12| AND |BR13| AND |BR14|) OR |Progressive BR:14|",
+            "requires": "(|BR1| AND |BR2| AND |BR3| AND |BR4| AND |BR5| AND |BR6| AND |BR7| AND |BR8| AND |BR9| AND |BR10| AND |BR11| AND |BR12| AND |BR13| AND |BR14| AND |BR15|) OR |Progressive BR:15|",
             "visible": true
         },
         {
             "name": "Any BR",
-            "requires": "(|BR1| OR |BR2| OR |BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|) OR |Progressive BR:1|",
+            "requires": "(|BR1| OR |BR2| OR |BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14| OR |BR15|) OR |Progressive BR:1|",
             "visible": false
         },
         {
             "name": "BR2+",
-            "requires": "|BR2| OR |BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR2| OR |BR3+|",
             "visible": false
         },
         {
             "name": "BR3+",
-            "requires": "|BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR3| OR |BR4+|",
             "visible": false
         },
         {
             "name": "BR4+",
-            "requires": "|BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR4| OR |BR5+|",
             "visible": false
         },
         {
             "name": "BR5+",
-            "requires": "|BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR5| OR |BR6+|",
             "visible": false
         },
         {
             "name": "BR6+",
-            "requires": "|BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR6| OR |BR7+|",
             "visible": false
         },
         {
             "name": "BR7+",
-            "requires": "|BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR7| OR |BR8+|",
             "visible": false
         },
         {
             "name": "BR8+",
-            "requires": "|BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR8| OR |BR9+|",
             "visible": false
         },
         {
             "name": "BR9+",
-            "requires": "|BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR9| OR |BR10+|",
             "visible": false
         },
         {
             "name": "BR10+",
-            "requires": "|BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR10| OR |BR11+|",
             "visible": false
         },
         {
             "name": "BR11+",
-            "requires": "|BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR11| OR |BR12+|",
             "visible": false
         },
         {
             "name": "BR12+",
-            "requires": "|BR12| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "requires": "|BR12| OR |BR13+|",
             "visible": false
         },
         {
             "name": "BR13+",
-            "requires": "|BR13| OR |BR14|",
+            "requires": "|BR13| OR |BR14+|",
+            "visible": false
+        },
+        {
+            "name": "BR14+",
+            "requires": "|BR14| OR |BR15|",
             "visible": false
         },
         
@@ -347,7 +357,7 @@
         },
         {
             "name": "SAM Defeatable",
-            "requires": "((|Anti-Radar Radiation Missiles (Aviation)| AND {YamlEnabled(upgrade_shuffle)}) OR {YamlDisabled(upgrade_shuffle)}) AND ((|Has USA| AND |BR11+|) OR (|Has Germany| AND |BR11+|) OR (|Has USSR| AND |BR11+|) OR (|Has GB| AND |BR1+|) OR (|Has China| AND |BR1+|) OR (|Has Italy| AND |BR1+|) OR (|Has France| AND |BR1+|) OR (|Has Sweden| AND |BR1+|) OR (|Has Israel| AND |BR1+|))",
+            "requires": "((|ARM (Aviation)| AND {YamlEnabled(upgrade_shuffle)}) OR {YamlDisabled(upgrade_shuffle)}) AND ( ( |Has USA| AND (|BR10+| AND (|Need Fighter| OR |Need Strike Aircraft|)) ) OR ( |Has Germany| AND ((|BR12| AND |Need Strike Aircraft|) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has USSR| AND (((|BR11| OR |BR14|) AND |Strike Aircraft|) OR (|BR12+| AND |Need Fighter|)) ) OR ( |Has GB| AND ((|BR11| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Japan| AND (|BR14| AND |Need Fighter|) ) OR ( |Has China| AND ((|BR13| AND ((|Need Fighter| AND {YamlEnabled(include_premium)}) OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Italy| AND (|BR14+| AND |Need Fighter|) ) OR ( |Has France| AND ((|BR10| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR13+| AND |Need Fighter|) ) OR ( |Has Sweden| AND (|BR14| AND |Need Fighter|) ) OR ( |Has Israel| AND (((|BR11| OR |BR12| OR |BR13| OR |BR14|) AND |Need Fighter|) OR (|Need Strike Aircraft| AND (|BR10| OR |BR 14+|))) ) )",
             "visible": false
         },
         {
