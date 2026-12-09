@@ -12,8 +12,7 @@
             "France",
             "Sweden",
             "Israel",
-            "Mission",
-            "Difficult Mission"
+            "Mission"
         ],
         "starting": true
     },
@@ -246,7 +245,10 @@
         "requires": "|Has Tank|"
     },
     "Mission": {
-        "requires": "{YamlDisabled(initial_mission_ticket)} OR (|Mission Ticket| AND {YamlEnabled(initial_mission_ticket)})"
+        "requires": "|Missions Unlocked|",
+        "connects_to": [
+            "Difficult Mission"
+        ]
     },
     "Difficult Mission": {
         "requires": "|Difficult Mission Ticket|"

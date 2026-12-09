@@ -714,7 +714,6 @@
             "count": 1,
             "category": [
                 "Ticket",
-                "Mission",
                 "Initial Mission Ticket"
             ],
             "progression": true,
@@ -724,8 +723,7 @@
             "name": "Difficult Mission Ticket",
             "count": 1,
             "category": [
-                "Ticket",
-                "Mission"
+                "Ticket"
             ],
             "progression": true,
             "sort-key": "row-10-1"

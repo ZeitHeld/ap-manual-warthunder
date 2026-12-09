@@ -233,7 +233,7 @@
             "group": "General Options"
         },
         "extra_missions":{
-            "display_name": "Extra Mission",
+            "display_name": "Extra Missions",
             "description": [
                 "Adds in Extra Missions as checks.",
                 "Some can be as simple as \"Make 5 Kills\", or as specific as.",

@@ -30,7 +30,7 @@ import logging
 ## The fill_slot_data method will be used to send data to the Manual client for later use, like deathlink.
 ########################################################################################
 
-GOAL_ID_HONOR = 4
+GOAL_ID_HONOR = 3
 TROPHY_NAME = "Medal of Honor"
 
 
@@ -76,6 +76,10 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     required_medals = get_option_value(multiworld, player, "medals_required")
     total_medals = get_option_value(multiworld, player, "medals_total")
 
+    logging.info("<WarThunder-Manual> (before_create_items_all) goal: *" + str(goal) + "*.")
+    logging.info("<WarThunder-Manual> (before_create_items_all) required_medals *" + str(required_medals) + "*.")
+    logging.info("<WarThunder-Manual> (before_create_items_all) total_medals *" + str(total_medals) + "*.")
+
     if goal == GOAL_ID_HONOR:
         if required_medals > total_medals:
             if required_medals > 45:
@@ -84,7 +88,12 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
                 total_medals = required_medals + 5
 
         if total_medals > 0:
+            logging.info("<WarThunder-Manual> (before_create_items_all) Adding *" + str(total_medals) + "* Medals to pool.")
             item_config[TROPHY_NAME] = total_medals
+
+        else:
+            logging.info("<WarThunder-Manual> (before_create_items_all) No Medals needed.")
+            pass
 
     return item_config
 

@@ -59,8 +59,9 @@ def after_options_defined(options: Type[PerGameCommonOptions]):
     # options.type_hints['goal'].aliases.update({"example": 0, "second_alias": 1})
     # options.type_hints['goal'].options.update({"example": 0, "second_alias": 1})  #for an alias to be valid it must also be in options
 
-    options.type_hints['goal'].aliases.update({"Country Targets": 1, "Every BR": 2, "Vehicle Targets": 3, "Earn Honor": 4})
-    options.type_hints['goal'].options.update({"Country Targets": 1, "Every BR": 2, "Vehicle Targets": 3, "Earn Honor": 4})
+    options.type_hints['goal'].aliases.update({"country_targets": 0, "every_br": 1, "vehicle_targets": 2, "earn_honor": 3})
+    options.type_hints['goal'].options.update({"country_targets": 0, "every_br": 1, "vehicle_targets": 2, "earn_honor": 3})
+    pass
 
 # Use this Hook if you want to add your Option to an Option group (existing or not)
 def before_option_groups_created(groups: dict[str, list[Type[Option[Any]]]]) -> dict[str, list[Type[Option[Any]]]]:
