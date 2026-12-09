@@ -107,7 +107,7 @@
             "sort-key": "row-1-1-14"
         },
         {
-            "name": "USA 14.X (Aviation)",
+            "name": "USA 15.X (Aviation)",
             "region": "USA Aviation",
             "category": ["USA", "Aviation"],
             "requires": "|BR15| AND (|Need Fighter| OR |Need Strike Aircraft|)",

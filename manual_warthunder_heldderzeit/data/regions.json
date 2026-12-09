@@ -54,7 +54,7 @@
             "Great Britain Bluewater",
             "Great Britain Coast"
         ],
-        "requires": "|Has Great Britain|"
+        "requires": "|Has GB|"
     },
     "Japan": {
         "connects_to": [
