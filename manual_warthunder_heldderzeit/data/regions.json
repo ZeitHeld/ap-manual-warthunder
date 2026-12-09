@@ -24,7 +24,7 @@
             "USA Bluewater",
             "USA Coast"
         ],
-        "requires": "|USA| AND {YamlDisabled(exclude_usa)}"
+        "requires": "|Has USA|"
     },
     "Germany": {
         "connects_to": [
@@ -34,7 +34,7 @@
             "Germany Bluewater",
             "Germany Coast"
         ],
-        "requires": "|Germany| AND {YamlDisabled(exclude_germany)}"
+        "requires": "|Has Germany|"
     },
     "USSR": {
         "connects_to": [
@@ -44,7 +44,7 @@
             "USSR Bluewater",
             "USSR Coast"
         ],
-        "requires": "|USSR| AND {YamlDisabled(exclude_ussr)}"
+        "requires": "|Has USSR|"
     },
     "Great Britain": {
         "connects_to": [
@@ -54,7 +54,7 @@
             "Great Britain Bluewater",
             "Great Britain Coast"
         ],
-        "requires": "|Great Britain| AND {YamlDisabled(exclude_brits)}"
+        "requires": "|Has Great Britain|"
     },
     "Japan": {
         "connects_to": [
@@ -64,7 +64,7 @@
             "Japan Bluewater",
             "Japan Coast"
         ],
-        "requires": "|Japan| AND {YamlDisabled(exclude_japan)}"
+        "requires": "|Has Japan|"
     },
     "China": {
         "connects_to": [
@@ -72,7 +72,7 @@
             "China Helicopter",
             "China Ground"
         ],
-        "requires": "|China| AND {YamlDisabled(exclude_china)}"
+        "requires": "|Has China|"
     },
     "Italy": {
         "connects_to": [
@@ -82,7 +82,7 @@
             "Italy Bluewater",
             "Italy Coast"
         ],
-        "requires": "|Italy| AND {YamlDisabled(exclude_italy)}"
+        "requires": "|Has Italy|"
     },
     "France": {
         "connects_to": [
@@ -92,7 +92,7 @@
             "France Bluewater",
             "France Coast"
         ],
-        "requires": "|France| AND {YamlDisabled(exclude_france)}"
+        "requires": "|Has France|"
     },
     "Sweden": {
         "connects_to": [
@@ -100,7 +100,7 @@
             "Sweden Helicopter",
             "Sweden Ground"
         ],
-        "requires": "|Sweden| AND {YamlDisabled(exclude_sweden)}"
+        "requires": "|Has Sweden|"
     },
     "Israel": {
         "connects_to": [
@@ -108,7 +108,7 @@
             "Israel Helicopter",
             "Israel Ground"
         ],
-        "requires": "|Israel| AND {YamlDisabled(exclude_israel)}"
+        "requires": "|Has Israel|"
     },
 
     "USA Aviation": {

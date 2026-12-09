@@ -656,6 +656,17 @@
             "sort-key": "row-4-4"
         },
         {
+            "name": "Anti-Radar Radiation Missiles (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammo",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-5"
+        },
+        {
             "name": "Bombs (Aviation)",
             "count": 1,
             "category": [

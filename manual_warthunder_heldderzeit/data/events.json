@@ -71,6 +71,7 @@
             "requires": "|BR 14.X| OR |Progressive BR:14|",
             "visible": false
         },
+
         {
             "name": "Every BR",
             "requires": "(|BR1| AND |BR2| AND |BR3| AND |BR4| AND |BR5| AND |BR6| AND |BR7| AND |BR8| AND |BR9| AND |BR10| AND |BR11| AND |BR12| AND |BR13| AND |BR14|) OR |Progressive BR:14|",
@@ -81,6 +82,67 @@
             "requires": "(|BR1| OR |BR2| OR |BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|) OR |Progressive BR:1|",
             "visible": false
         },
+        {
+            "name": "BR2+",
+            "requires": "|BR2| OR |BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR3+",
+            "requires": "|BR3| OR |BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR4+",
+            "requires": "|BR4| OR |BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR5+",
+            "requires": "|BR5| OR |BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR6+",
+            "requires": "|BR6| OR |BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR7+",
+            "requires": "|BR7| OR |BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR8+",
+            "requires": "|BR8| OR |BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR9+",
+            "requires": "|BR9| OR |BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR10+",
+            "requires": "|BR10| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR11+",
+            "requires": "|BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR12+",
+            "requires": "|BR12| OR |BR11| OR |BR12| OR |BR13| OR |BR14|",
+            "visible": false
+        },
+        {
+            "name": "BR13+",
+            "requires": "|BR13| OR |BR14|",
+            "visible": false
+        },
+        
 
         {
             "name": "Has Plane",
@@ -116,6 +178,57 @@
             "name": "Has Every Vehicle",
             "requires": "(|Has Plane| OR {YamlEnabled(exclude_planes)}) AND (|Has Helicopter| OR {YamlEnabled(exclude_helis)}) AND (|Has Tank| OR {YamlEnabled(exclude_tanks)}) AND (|Has Blue Fleet| OR {YamlEnabled(exclude_bluefleet)}) AND (|Has Coast Fleet| OR {YamlEnabled(exclude_coastals)})",
             "visible": true
+        },
+
+        {
+            "name": "Has USA",
+            "requires": "|USA| AND {YamlDisabled(exclude_usa)}",
+            "visible": false
+        },
+        {
+            "name": "Has Germany",
+            "requires": "|Germany| AND {YamlDisabled(exclude_germany)}",
+            "visible": false
+        },
+        {
+            "name": "Has USSR",
+            "requires": "|USSR| AND {YamlDisabled(exclude_ussr)}",
+            "visible": false
+        },
+        {
+            "name": "Has GB",
+            "requires": "|Great Britain| AND {YamlDisabled(exclude_brits)}",
+            "visible": false
+        },
+        {
+            "name": "Has Japan",
+            "requires": "|Japan| AND {YamlDisabled(exclude_japan)}",
+            "visible": false
+        },
+        {
+            "name": "Has China",
+            "requires": "|China| AND {YamlDisabled(exclude_china)}",
+            "visible": false
+        },
+        {
+            "name": "Has Italy",
+            "requires": "|Italy| AND {YamlDisabled(exclude_italy)}",
+            "visible": false
+        },
+        {
+            "name": "Has France",
+            "requires": "|France| AND {YamlDisabled(exclude_france)}",
+            "visible": false
+        },
+        {
+            "name": "Has Sweden",
+            "requires": "|Sweden| AND {YamlDisabled(exclude_sweden)}",
+            "visible": false
+        },
+        {
+            "name": "Has Israel",
+            "requires": "|Israel| AND {YamlDisabled(exclude_israel)}",
+            "visible": false
         },
 		
         {
@@ -225,6 +338,22 @@
             "name": "Missions Unlocked",
             "requires": "{YamlDisabled(initial_mission_ticket)} OR (|Mission Ticket| AND {YamlEnabled(initial_mission_ticket)})",
             "visible": true
+        },
+
+        {
+            "name": "Convoy Defeatable",
+            "requires": "",
+            "visible": false
+        },
+        {
+            "name": "SAM Defeatable",
+            "requires": "((|Anti-Radar Radiation Missiles (Aviation)| AND {YamlEnabled(upgrade_shuffle)}) OR {YamlDisabled(upgrade_shuffle)}) AND ((|Has USA| AND |BR11+|) OR (|Has Germany| AND |BR11+|) OR (|Has USSR| AND |BR11+|) OR (|Has GB| AND |BR1+|) OR (|Has China| AND |BR1+|) OR (|Has Italy| AND |BR1+|) OR (|Has France| AND |BR1+|) OR (|Has Sweden| AND |BR1+|) OR (|Has Israel| AND |BR1+|))",
+            "visible": false
+        },
+        {
+            "name": "Spawn Destroyable",
+            "requires": "",
+            "visible": false
         }
     ]
 }
