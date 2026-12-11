@@ -2902,6 +2902,20 @@
             "region": "Mission",
             "category": ["Mission", "Aviation"],
             "requires": "|Any BR| AND |Has Plane|",
+            "sort-key": "row-11-2-1"
+        },
+        {
+            "name": "Defeat 3 Entire Convoys (Aviation)",
+            "region": "Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Plane|",
+            "sort-key": "row-11-2-3"
+        },
+        {
+            "name": "Defeat 5 Entire Convoys (Aviation)",
+            "region": "Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Plane|",
             "sort-key": "row-11-2-5"
         },
 
