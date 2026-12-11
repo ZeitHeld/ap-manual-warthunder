@@ -2736,19 +2736,56 @@
 
 
         {
-            "name": "Defeat 2 Player Targets in one Round",
+            "name": "Destroy 2 Player Targets in one Round",
             "region": "Difficult Mission",
             "category": ["Mission"],
             "requires": "|Any BR| AND |Has Any Vehicle|",
-            "sort-key": "row-10-0-2"
+            "sort-key": "row-9-0-2"
         },
         {
-            "name": "Defeat 3 Player Targets in one Round",
+            "name": "Destroy 3 Player Targets in one Round",
             "region": "Difficult Mission",
             "category": ["Mission"],
             "requires": "|Any BR| AND |Has Any Vehicle|",
-            "sort-key": "row-10-0-3"
+            "sort-key": "row-9-0-3"
         },
+
+        {
+            "name": "Destroy 5 Aircraft Targets Total (Aviation)",
+            "region": "Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Any Vehicle|",
+            "sort-key": "row-9-1-5"
+        },
+        {
+            "name": "Destroy 10 Aircraft Targets Total (Aviation)",
+            "region": "Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Any Vehicle|",
+            "sort-key": "row-9-1-10"
+        },
+        {
+            "name": "Destroy 15 Aircraft Targets Total (Aviation)",
+            "region": "Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Any Vehicle|",
+            "sort-key": "row-9-1-15"
+        },
+        {
+            "name": "Destroy 20 Aircraft Targets Total (Aviation)",
+            "region": "Difficult Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Any Vehicle|",
+            "sort-key": "row-9-1-20"
+        },
+        {
+            "name": "Destroy 30 Aircraft Targets Total (Aviation)",
+            "region": "Difficult Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Any Vehicle|",
+            "sort-key": "row-9-1-30"
+        },
+
 
         {
             "name": "Win 1 Round",
