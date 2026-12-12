@@ -103,8 +103,20 @@
     "Modification": {
         "yaml_option": ["upgrade_shuffle"]
     },
-    "Ammo": {
-        "yaml_option": ["upgrade_shuffle"]
+    "Ammunition": {
+        "yaml_option": ["ammo_shuffle"]
+    },
+    "Ammo Belts": {
+        "yaml_option": ["ammo_shuffle"],
+        "hidden": true
+    },
+    "Bombs": {
+        "yaml_option": ["ammo_shuffle"],
+        "hidden": true
+    },
+    "Missiles": {
+        "yaml_option": ["ammo_shuffle"],
+        "hidden": true
     },
     "Ability": {
         "yaml_option": ["upgrade_shuffle"]
@@ -148,5 +160,9 @@
     "Repair Trap": {
         "hidden": true,
         "yaml_option": ["repair_traps"]
+    },
+    "Nap Trap": {
+        "hidden": true,
+        "yaml_option": ["nap_traps"]
     }
 }

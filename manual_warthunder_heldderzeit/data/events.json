@@ -361,8 +361,13 @@
             "visible": false
         },
         {
+            "name": "Has Any Bomb",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |@Bomb|)",
+            "visible": false
+        },
+        {
             "name": "Spawn Destroyable",
-            "requires": "",
+            "requires": "|Need Bomber| AND |Has Any Bomb|",
             "visible": false
         }
     ]

@@ -181,7 +181,7 @@
             "group": "General Options"
         },
         "upgrade_shuffle":{
-            "display_name": "Shuffle Upgrades",
+            "display_name": "Shuffle Modifications",
             "description": [
                 "WIP - Aviation only",
                 "Whether or not Modifications and Ammos need to be found to be used.",
@@ -196,13 +196,13 @@
                 "spoiler"
             ],
             "default": false,
-            "group": "General Options"
+            "group": "Randomization Options"
         },
         "include_base_abilities":{
             "display_name": "Shuffle Base Abilities",
             "description": [
                 "WIP - Aviation only",
-                "Does nothing if \"Shuffle Upgrades\" is disabled.",
+                "Does nothing if \"Shuffle Modifications\" is disabled.",
                 "If turned on, also shuffle around base abilities, like repairing, flaps."
             ],
             "type": "Toggle",
@@ -213,13 +213,13 @@
                 "spoiler"
             ],
             "default": false,
-            "group": "General Options"
+            "group": "Randomization Options"
         },
         "include_advanced_abilities":{
             "display_name": "Shuffle Advanced Abilities",
             "description": [
                 "WIP - Aviation only",
-                "Does nothing if \"Shuffle Upgrades\" is disabled.",
+                "Does nothing if \"Shuffle Modifications\" is disabled.",
                 "If turned on, also shuffle around advanced abilities for vehicles with a high BR, like radar, thrust vectoring."
             ],
             "type": "Toggle",
@@ -230,7 +230,7 @@
                 "spoiler"
             ],
             "default": false,
-            "group": "General Options"
+            "group": "Randomization Options"
         },
         "extra_missions":{
             "display_name": "Extra Missions",
@@ -248,7 +248,25 @@
                 "spoiler"
             ],
             "default": false,
-            "group": "General Options"
+            "group": "Randomization Options"
+        },
+        "ammo_shuffle":{
+            "display_name": "Shuffle Ammunition",
+            "description": [
+                "WIP - Aviation only",
+                "Whether or not Ammos need to be found to be used.",
+                "If turned on, disable all Missiles and Bombs and you're not allowed to use",
+                "any Ammo other than the defaults in the top row, until it has been found."
+            ],
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template",
+                "spoiler"
+            ],
+            "default": false,
+            "group": "Randomization Options"
         },
         "complex_vehicles":{
             "display_name": "Complex Vehicle Types (Game Roles)",
@@ -532,6 +550,19 @@
         "repair_traps":{
             "display_name": "No Repair Traps",
             "description": "When receiving a \"No Repair Trap\", you cannot repair your vehicle until the end of the match.",
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template",
+                "spoiler"
+            ],
+            "default": true,
+            "group": "Trap Options"
+        },
+        "nap_traps":{
+            "display_name": "Driver Nap Traps",
+            "description": "When receiving a \"Driver Nap Trap\", you must leave your hands off of the keyboard for 5 seconds. This can cause the vehicle to keep moving and being unable to turn.",
             "type": "Toggle",
             "visibility": [
                 "simple_ui",

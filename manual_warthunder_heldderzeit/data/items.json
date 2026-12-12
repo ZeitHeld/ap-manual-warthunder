@@ -510,17 +510,18 @@
             "sort-key": "row-2-15"
         },
         {
-            "name": "New Rump (Aviation)",
+            "name": "Fusselage Repair (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
                 "Aviation"
             ],
+            "progression": true,
             "useful": true,
             "sort-key": "row-3-1"
         },
         {
-            "name": "New Compressor (Aviation)",
+            "name": "Compressor (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -540,7 +541,7 @@
             "sort-key": "row-3-3"
         },
         {
-            "name": "New Wings (Aviation)",
+            "name": "Wings Repair (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -550,7 +551,7 @@
             "sort-key": "row-3-4"
         },
         {
-            "name": "Anti-G-Suit (Aviation)",
+            "name": "G-Suit (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -560,17 +561,18 @@
             "sort-key": "row-3-5"
         },
         {
-            "name": "New Engine (Aviation)",
+            "name": "Engine (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
                 "Aviation"
             ],
+            "progression": true,
             "useful": true,
             "sort-key": "row-3-6"
         },
         {
-            "name": "New Airframe (Aviation)",
+            "name": "Airframe (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -580,7 +582,7 @@
             "sort-key": "row-3-7"
         },
         {
-            "name": "New Cover (Aviation)",
+            "name": "Cover (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -590,7 +592,7 @@
             "sort-key": "row-3-8"
         },
         {
-            "name": "Rump Repair (Aviation)",
+            "name": "EFS (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -600,7 +602,7 @@
             "sort-key": "row-3-9"
         },
         {
-            "name": "Chaff (Aviation)",
+            "name": "Engine Injection (Aviation)",
             "count": 1,
             "category": [
                 "Modification",
@@ -608,6 +610,16 @@
             ],
             "useful": true,
             "sort-key": "row-3-10"
+        },
+        {
+            "name": "Chaff (Aviation)",
+            "count": 1,
+            "category": [
+                "Modification",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-3-11"
         },
         {
             "name": "Fire Extinguisher (Aviation)",
@@ -618,73 +630,250 @@
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-3-11"
+            "sort-key": "row-3-12"
         },
         {
-            "name": "Ammo Belts (Aviation)",
+            "name": "New Boosters (Aviation)",
             "count": 1,
             "category": [
-                "Ammo",
+                "Modification",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-3-13"
+        },
+        {
+            "name": "Air Targets Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-0-1"
+        },
+        {
+            "name": "Armored Targets Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-2"
+        },
+        {
+            "name": "Light Armor Targets Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-3"
+        },
+        {
+            "name": "Ground Targets Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-0-4"
+        },
+        {
+            "name": "Tracers Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-5"
+        },
+        {
+            "name": "Stealth Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-6"
+        },
+        {
+            "name": "Universal Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-6"
+        },
+        {
+            "name": "AP-T Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-6"
+        },
+        {
+            "name": "HEFI-T Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-0-6"
+        },
+        {
+            "name": "IAI Ammo Belt (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Ammo Belts",
                 "Aviation"
             ],
             "progression": false,
             "useful": true,
-            "sort-key": "row-4-1"
+            "sort-key": "row-4-0-6"
         },
         {
             "name": "Semi-Active Radar Missiles (Aviation)",
             "count": 1,
             "category": [
-                "Ammo",
+                "Ammunition",
+                "Missiles",
                 "Aviation"
             ],
             "progression": false,
             "useful": true,
-            "sort-key": "row-4-2"
+            "sort-key": "row-4-1-2"
         },
         {
             "name": "Active Radar Missiles (Aviation)",
             "count": 1,
             "category": [
-                "Ammo",
+                "Ammunition",
+                "Missiles",
                 "Aviation"
             ],
-            "progression": false,
+            "progression": true,
             "useful": true,
-            "sort-key": "row-4-3"
+            "sort-key": "row-4-1-3"
         },
         {
             "name": "Infrared Missiles (Aviation)",
             "count": 1,
             "category": [
-                "Ammo",
+                "Ammunition",
+                "Missiles",
                 "Aviation"
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-4-4"
+            "sort-key": "row-4-1-4"
         },
         {
             "name": "ARM (Aviation)",
             "count": 1,
             "category": [
-                "Ammo",
+                "Ammunition",
+                "Missiles",
                 "Aviation"
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-4-5"
+            "sort-key": "row-4-1-5"
         },
         {
-            "name": "Bombs (Aviation)",
+            "name": "ASM (Aviation)",
             "count": 1,
             "category": [
-                "Ammo",
+                "Ammunition",
+                "Missiles",
                 "Aviation"
             ],
-            "progression": false,
+            "progression": true,
             "useful": true,
-            "sort-key": "row-4-50"
+            "sort-key": "row-4-1-5"
+        },
+        {
+            "name": "Guided Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-2-1"
+        },
+        {
+            "name": "Parachute Retarded Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-2-2"
+        },
+        {
+            "name": "Incendiary Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-2-3"
+        },
+        {
+            "name": "Combined Effects Munition Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-2-4"
+        },
+        {
+            "name": "Targeting Pod Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-2-5"
         },
         {
             "name": "Repairing / Back to Base",
@@ -695,7 +884,7 @@
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-5-0"
+            "sort-key": "row-5-1-1"
         },
         {
             "name": "Flaps",
@@ -706,7 +895,18 @@
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-5-1"
+            "sort-key": "row-5-1-2"
+        },
+        {
+            "name": "Parachute",
+            "count": 1,
+            "category": [
+                "Ability",
+                "Base Ability"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-5-1-3"
         },
         {
             "name": "Thrust Vector",
@@ -717,7 +917,7 @@
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-5-10"
+            "sort-key": "row-5-2-1"
         },
         {
             "name": "Radar",
@@ -727,7 +927,7 @@
                 "Advanced Ability"
             ],
             "progression": true,
-            "sort-key": "row-5-11"
+            "sort-key": "row-5-2-2"
         },
         {
             "name": "Mission Ticket",
@@ -777,6 +977,16 @@
             ],
             "trap": true,
             "sort-key": "row-90-2"
+        },
+        {
+            "name": "Driver Nap Trap",
+            "count": 0,
+            "category": [
+                "Traps",
+                "Nap Trap"
+            ],
+            "trap": true,
+            "sort-key": "row-90-3"
         },
         {
             "name": "Medal of Honor",

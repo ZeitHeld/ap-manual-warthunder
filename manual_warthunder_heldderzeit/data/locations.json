@@ -2982,28 +2982,28 @@
             "name": "Destroy 1 Enemy Landing Site (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Spawn Destroyable|",
             "sort-key": "row-11-4-1"
         },
         {
             "name": "Destroy 3 Enemy Landing Sites (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Spawn Destroyable|",
             "sort-key": "row-11-4-3"
         },
         {
             "name": "Destroy 5 Enemy Landing Sites (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Spawn Destroyable|",
             "sort-key": "row-11-4-5"
         },
         {
             "name": "Destroy 10 Enemy Landing Sites (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Spawn Destroyable|",
             "sort-key": "row-11-4-10"
         },
 
