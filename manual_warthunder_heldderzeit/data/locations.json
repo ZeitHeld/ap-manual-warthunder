@@ -2955,6 +2955,13 @@
             "requires": "|Any BR| AND |Has Plane|",
             "sort-key": "row-11-2-5"
         },
+        {
+            "name": "Defeat 10 Entire Convoys (Aviation)",
+            "region": "Mission",
+            "category": ["Mission", "Aviation"],
+            "requires": "|Any BR| AND |Has Plane|",
+            "sort-key": "row-11-2-10"
+        },
 
         {
             "name": "Defeat 1 SAM Station (Aviation)",
