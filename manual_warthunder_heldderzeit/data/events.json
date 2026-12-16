@@ -395,6 +395,47 @@
         {
             "name": "Air Missiles",
             "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Regular Missiles (Aviation)|)"
+        },
+
+        {
+            "name": "Shuffle Modifications - Enabled",
+            "requires": "{YamlEnabled(upgrade_shuffle)}",
+            "category": [
+                "#Options"
+            ],
+            "visible": true
+        },
+        {
+            "name": "Shuffle Base Abilities - Enabled",
+            "requires": "{YamlEnabled(include_base_abilities)}",
+            "category": [
+                "#Options"
+            ],
+            "visible": true
+        },
+        {
+            "name": "Shuffle Advanced Abilities - Enabled",
+            "requires": "{YamlEnabled(include_advanced_abilities)}",
+            "category": [
+                "#Options"
+            ],
+            "visible": true
+        },
+        {
+            "name": "Include Premium Vehicles - Enabled",
+            "requires": "{YamlEnabled(include_premium)}",
+            "category": [
+                "#Options"
+            ],
+            "visible": true
+        },
+        {
+            "name": "Include Old Vehicles - Enabled",
+            "requires": "{YamlEnabled(include_old_vehicles)}",
+            "category": [
+                "#Options"
+            ],
+            "visible": true
         }
     ]
 }
