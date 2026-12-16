@@ -3,77 +3,77 @@
     "data": [
         {
             "name": "BR1",
-            "requires": "|BR 1.X| OR |Progressive BR:1|",
+            "requires": "(|BR 1.X| OR |Progressive BR:1|)",
             "visible": false
         },
         {
             "name": "BR2",
-            "requires": "|BR 2.X| OR |Progressive BR:2|",
+            "requires": "(|BR 2.X| OR |Progressive BR:2|)",
             "visible": false
         },
         {
             "name": "BR3",
-            "requires": "|BR 3.X| OR |Progressive BR:3|",
+            "requires": "(|BR 3.X| OR |Progressive BR:3|)",
             "visible": false
         },
         {
             "name": "BR4",
-            "requires": "|BR 4.X| OR |Progressive BR:4|",
+            "requires": "(|BR 4.X| OR |Progressive BR:4|)",
             "visible": false
         },
         {
             "name": "BR5",
-            "requires": "|BR 5.X| OR |Progressive BR:5|",
+            "requires": "(|BR 5.X| OR |Progressive BR:5|)",
             "visible": false
         },
         {
             "name": "BR6",
-            "requires": "|BR 6.X| OR |Progressive BR:6|",
+            "requires": "(|BR 6.X| OR |Progressive BR:6|)",
             "visible": false
         },
         {
             "name": "BR7",
-            "requires": "|BR 7.X| OR |Progressive BR:7|",
+            "requires": "(|BR 7.X| OR |Progressive BR:7|)",
             "visible": false
         },
         {
             "name": "BR8",
-            "requires": "|BR 8.X| OR |Progressive BR:8|",
+            "requires": "(|BR 8.X| OR |Progressive BR:8|)",
             "visible": false
         },
         {
             "name": "BR9",
-            "requires": "|BR 9.X| OR |Progressive BR:9|",
+            "requires": "(|BR 9.X| OR |Progressive BR:9|)",
             "visible": false
         },
         {
             "name": "BR10",
-            "requires": "|BR 10.X| OR |Progressive BR:10|",
+            "requires": "(|BR 10.X| OR |Progressive BR:10|) AND |Chaff| AND |AMM |",
             "visible": false
         },
         {
             "name": "BR11",
-            "requires": "|BR 11.X| OR |Progressive BR:11|",
+            "requires": "(|BR 11.X| OR |Progressive BR:11|) AND |Chaff| AND (|AAM| OR |Air Missiles|)",
             "visible": false
         },
         {
             "name": "BR12",
-            "requires": "|BR 12.X| OR |Progressive BR:12|",
+            "requires": "(|BR 12.X| OR |Progressive BR:12|) AND |Chaff| AND (|AAM| OR |Air Missiles|)",
             "visible": false
         },
         {
             "name": "BR13",
-            "requires": "|BR 13.X| OR |Progressive BR:13|",
+            "requires": "(|BR 13.X| OR |Progressive BR:13|) AND |Chaff| AND (|AAM| OR |Air Missiles|)",
             "visible": false
         },
         {
             "name": "BR14",
-            "requires": "|BR 14.X| OR |Progressive BR:14|",
+            "requires": "(|BR 14.X| OR |Progressive BR:14|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND |ARM|",
             "visible": false
         },
         {
             "name": "BR15",
-            "requires": "|BR 15.X| OR |Progressive BR:15|",
+            "requires": "(|BR 15.X| OR |Progressive BR:15|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND |ARM|",
             "visible": false
         },
 
@@ -357,7 +357,7 @@
         },
         {
             "name": "SAM Defeatable",
-            "requires": "((|ARM (Aviation)| AND {YamlEnabled(upgrade_shuffle)}) OR {YamlDisabled(upgrade_shuffle)}) AND ( ( |Has USA| AND (|BR10+| AND (|Need Fighter| OR |Need Strike Aircraft|)) ) OR ( |Has Germany| AND ((|BR12| AND |Need Strike Aircraft|) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has USSR| AND (((|BR11| OR |BR14|) AND |Strike Aircraft|) OR (|BR12+| AND |Need Fighter|)) ) OR ( |Has GB| AND ((|BR11| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Japan| AND (|BR14| AND |Need Fighter|) ) OR ( |Has China| AND ((|BR13| AND ((|Need Fighter| AND {YamlEnabled(include_premium)}) OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Italy| AND (|BR14+| AND |Need Fighter|) ) OR ( |Has France| AND ((|BR10| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR13+| AND |Need Fighter|) ) OR ( |Has Sweden| AND (|BR14| AND |Need Fighter|) ) OR ( |Has Israel| AND (((|BR11| OR |BR12| OR |BR13| OR |BR14|) AND |Need Fighter|) OR (|Need Strike Aircraft| AND (|BR10| OR |BR14+|))) ) )",
+            "requires": "((|ARM| AND {YamlEnabled(upgrade_shuffle)}) OR {YamlDisabled(upgrade_shuffle)}) AND ( ( |Has USA| AND (|BR10+| AND (|Need Fighter| OR |Need Strike Aircraft|)) ) OR ( |Has Germany| AND ((|BR12| AND |Need Strike Aircraft|) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has USSR| AND (((|BR11| OR |BR14|) AND |Strike Aircraft|) OR (|BR12+| AND |Need Fighter|)) ) OR ( |Has GB| AND ((|BR11| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Japan| AND (|BR14| AND |Need Fighter|) ) OR ( |Has China| AND ((|BR13| AND ((|Need Fighter| AND {YamlEnabled(include_premium)}) OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Italy| AND (|BR14+| AND |Need Fighter|) ) OR ( |Has France| AND ((|BR10| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR13+| AND |Need Fighter|) ) OR ( |Has Sweden| AND (|BR14| AND |Need Fighter|) ) OR ( |Has Israel| AND (((|BR11| OR |BR12| OR |BR13| OR |BR14|) AND |Need Fighter|) OR (|Need Strike Aircraft| AND (|BR10| OR |BR14+|))) ) )",
             "visible": false
         },
         {
@@ -369,6 +369,32 @@
             "name": "Spawn Destroyable",
             "requires": "|Need Bomber| AND |Has Any Bomb|",
             "visible": false
+        },
+
+        {
+            "name": "ARM",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Anti-radiation Missiles / ARM (Aviation)|)"
+        },
+        {
+            "name": "ASM",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Anti-ship Missiles / ASM (Aviation)|)"
+        },
+
+        {
+            "name": "Chaff",
+            "requires": "{YamlDisabled(upgrade_shuffle)} OR ({YamlEnabled(upgrade_shuffle)} AND |Chaff (Aviation)|)"
+        },
+        {
+            "name": "AAM",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Anti-to-air Missiles (Aviation)|)"
+        },
+        {
+            "name": "AGM",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Anti-to-ground Missiles (Aviation)|)"
+        },
+        {
+            "name": "Air Missiles",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Regular Missiles (Aviation)|)"
         }
     ]
 }

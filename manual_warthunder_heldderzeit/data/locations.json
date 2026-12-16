@@ -3011,49 +3011,49 @@
             "name": "Defeat 1 Regular Water Target (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-1"
         },
         {
             "name": "Defeat 5 Regular Water Targets (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-5"
         },
         {
             "name": "Defeat 10 Regular Water Targets (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-10"
         },
         {
             "name": "Defeat 15 Regular Water Targets (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-15"
         },
         {
             "name": "Defeat 20 Regular Water Targets (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-20"
         },
         {
             "name": "Defeat 25 Regular Water Targets (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-25"
         },
         {
             "name": "Defeat 30 Regular Water Targets (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|Any BR| AND |Has Plane|",
+            "requires": "|Any BR| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-11-30"
         },
 
@@ -3061,28 +3061,28 @@
             "name": "Defeat 1 Carrier (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|BR9+| AND |Has Plane|",
+            "requires": "|BR9+| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-12-1"
         },
         {
             "name": "Defeat 2 Carrier (Aviation)",
             "region": "Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|BR9+| AND |Has Plane|",
+            "requires": "|BR9+| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-12-2"
         },
         {
             "name": "Defeat 3 Carrier (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|BR10+| AND |Has Plane|",
+            "requires": "|BR10+| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-12-3"
         },
         {
             "name": "Defeat 5 Carrier (Aviation)",
             "region": "Difficult Mission",
             "category": ["Mission", "Aviation"],
-            "requires": "|BR10+| AND |Has Plane|",
+            "requires": "|BR10+| AND |Has Plane| AND |ASM|",
             "sort-key": "row-11-12-5"
         },
 

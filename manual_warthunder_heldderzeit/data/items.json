@@ -618,6 +618,7 @@
                 "Modification",
                 "Aviation"
             ],
+            "progression": true,
             "useful": true,
             "sort-key": "row-3-11"
         },
@@ -628,7 +629,6 @@
                 "Modification",
                 "Aviation"
             ],
-            "progression": true,
             "useful": true,
             "sort-key": "row-3-12"
         },
@@ -643,6 +643,17 @@
             "sort-key": "row-3-13"
         },
         {
+            "name": "MAW (Aviation)",
+            "count": 1,
+            "category": [
+                "Modification",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-3-14"
+        },
+        {
             "name": "Air Targets Ammo Belt (Aviation)",
             "count": 1,
             "category": [
@@ -650,7 +661,6 @@
                 "Ammo Belts",
                 "Aviation"
             ],
-            "progression": true,
             "useful": true,
             "sort-key": "row-4-0-1"
         },
@@ -684,7 +694,6 @@
                 "Ammo Belts",
                 "Aviation"
             ],
-            "progression": true,
             "useful": true,
             "sort-key": "row-4-0-4"
         },
@@ -719,7 +728,7 @@
                 "Aviation"
             ],
             "useful": true,
-            "sort-key": "row-4-0-6"
+            "sort-key": "row-4-0-7"
         },
         {
             "name": "AP-T Ammo Belt (Aviation)",
@@ -730,7 +739,7 @@
                 "Aviation"
             ],
             "useful": true,
-            "sort-key": "row-4-0-6"
+            "sort-key": "row-4-0-8"
         },
         {
             "name": "HEFI-T Ammo Belt (Aviation)",
@@ -741,7 +750,7 @@
                 "Aviation"
             ],
             "useful": true,
-            "sort-key": "row-4-0-6"
+            "sort-key": "row-4-0-9"
         },
         {
             "name": "IAI Ammo Belt (Aviation)",
@@ -751,24 +760,71 @@
                 "Ammo Belts",
                 "Aviation"
             ],
-            "progression": false,
             "useful": true,
-            "sort-key": "row-4-0-6"
+            "sort-key": "row-4-0-10"
         },
         {
-            "name": "Semi-Active Radar Missiles (Aviation)",
+            "name": "Regular Missiles (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
                 "Missiles",
                 "Aviation"
             ],
-            "progression": false,
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-1-0"
+        },
+        {
+            "name": "Air-to-air Missiles (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Missiles",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-1-0"
+        },
+        {
+            "name": "Air-to-ground Missiles (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Missiles",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-1-0"
+        },
+        {
+            "name": "Anti-radiation Missiles / ARM (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Missiles",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-1-1"
+        },
+        {
+            "name": "Anti-ship Missiles / ASM (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Missiles",
+                "Aviation"
+            ],
+            "progression": true,
             "useful": true,
             "sort-key": "row-4-1-2"
         },
         {
-            "name": "Active Radar Missiles (Aviation)",
+            "name": "Rockets (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
@@ -780,7 +836,7 @@
             "sort-key": "row-4-1-3"
         },
         {
-            "name": "Infrared Missiles (Aviation)",
+            "name": "Cluster Missiles (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
@@ -792,7 +848,7 @@
             "sort-key": "row-4-1-4"
         },
         {
-            "name": "ARM (Aviation)",
+            "name": "Penetrating Warhead Missiles (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
@@ -804,16 +860,16 @@
             "sort-key": "row-4-1-5"
         },
         {
-            "name": "ASM (Aviation)",
+            "name": "Regular Bombs (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
-                "Missiles",
+                "Bombs",
                 "Aviation"
             ],
             "progression": true,
             "useful": true,
-            "sort-key": "row-4-1-5"
+            "sort-key": "row-4-2-0"
         },
         {
             "name": "Guided Bombs (Aviation)",
@@ -864,7 +920,7 @@
             "sort-key": "row-4-2-4"
         },
         {
-            "name": "Targeting Pod Bombs (Aviation)",
+            "name": "Tail Fin Retarded Bombs (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
@@ -874,6 +930,41 @@
             "progression": true,
             "useful": true,
             "sort-key": "row-4-2-5"
+        },
+        {
+            "name": "Ground Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-2-6"
+        },
+        {
+            "name": "Targeting Pods (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Misc Ammo",
+                "Aviation"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-1"
+        },
+        {
+            "name": "Secondary Machine Gun (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Misc Ammo",
+                "Aviation"
+            ],
+            "useful": true,
+            "sort-key": "row-4-3-2"
         },
         {
             "name": "Repairing / Back to Base",
