@@ -362,7 +362,7 @@
         },
         {
             "name": "Has Any Bomb",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |@Bomb|)",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |@Bombs|)",
             "visible": false
         },
         {
@@ -386,11 +386,11 @@
         },
         {
             "name": "AAM",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Anti-to-air Missiles (Aviation)|)"
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Air-to-air Missiles (Aviation)|)"
         },
         {
             "name": "AGM",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Anti-to-ground Missiles (Aviation)|)"
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |Air-to-ground Missiles (Aviation)|)"
         },
         {
             "name": "Air Missiles",
