@@ -111,11 +111,11 @@
         "hidden": true
     },
     "Bombs": {
-        "yaml_option": ["ammo_shuffle"],
+        "yaml_option": ["ammo_shuffle", "bomb_shuffle"],
         "hidden": true
     },
     "Missiles": {
-        "yaml_option": ["ammo_shuffle"],
+        "yaml_option": ["ammo_shuffle", "missile_shuffle"],
         "hidden": true
     },
     "Ability": {
@@ -164,5 +164,14 @@
     "Nap Trap": {
         "hidden": true,
         "yaml_option": ["nap_traps"]
+    },
+
+    "Ammo By Name": {
+        "hidden": true,
+        "yaml_option": ["!ammo_name_or_guidance"]
+    },
+    "Ammo By Guidance": {
+        "hidden": true,
+        "yaml_option": ["ammo_name_or_guidance"]
     }
 }

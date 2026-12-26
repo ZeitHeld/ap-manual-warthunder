@@ -268,6 +268,58 @@
             "default": false,
             "group": "Randomization Options"
         },
+        "missile_shuffle":{
+            "display_name": "Shuffle Missiles (Aviation)",
+            "description": [
+                "WIP - Aviation only - NEEDS AMMO SHUFFLE",
+                "Whether or not Missiles need to be found to be used.",
+                "If turned on, disable all Missiles until it has been found."
+            ],
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template",
+                "spoiler"
+            ],
+            "default": false,
+            "group": "Randomization Options"
+        },
+        "bomb_shuffle":{
+            "display_name": "Shuffle Bombs (Aviation)",
+            "description": [
+                "WIP - Aviation only - NEEDS AMMO SHUFFLE",
+                "Whether or not Bombs need to be found to be used.",
+                "If turned on, disable all Bombs until it has been found."
+            ],
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template",
+                "spoiler"
+            ],
+            "default": false,
+            "group": "Randomization Options"
+        },
+        "ammo_name_or_guidance":{
+            "display_name": "Shuffle Ammo by Name or Guidance",
+            "description": [
+                "WIP - Aviation only",
+                "How to categorize Shuffled Ammunition.",
+                "ON - BY GUIDANCE",
+                "OFF - BY NAME"
+            ],
+            "type": "Toggle",
+            "visibility": [
+                "simple_ui",
+                "complex_ui",
+                "template",
+                "spoiler"
+            ],
+            "default": false,
+            "group": "Randomization Options"
+        },
         "complex_vehicles":{
             "display_name": "Complex Vehicle Types (Game Roles)",
             "description": [
