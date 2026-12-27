@@ -360,9 +360,20 @@
             "requires": "((|ARM| AND {YamlEnabled(upgrade_shuffle)}) OR {YamlDisabled(upgrade_shuffle)}) AND ( ( |Has USA| AND (|BR10+| AND (|Need Fighter| OR |Need Strike Aircraft|)) ) OR ( |Has Germany| AND ((|BR12| AND |Need Strike Aircraft|) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has USSR| AND (((|BR11| OR |BR14|) AND |Strike Aircraft|) OR (|BR12+| AND |Need Fighter|)) ) OR ( |Has GB| AND ((|BR11| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Japan| AND (|BR14| AND |Need Fighter|) ) OR ( |Has China| AND ((|BR13| AND ((|Need Fighter| AND {YamlEnabled(include_premium)}) OR |Need Strike Aircraft|)) OR (|BR14+| AND |Need Fighter|)) ) OR ( |Has Italy| AND (|BR14+| AND |Need Fighter|) ) OR ( |Has France| AND ((|BR10| AND |Need Strike Aircraft|) OR (|BR12| AND (|Need Fighter| OR |Need Strike Aircraft|)) OR (|BR13+| AND |Need Fighter|) ) OR ( |Has Sweden| AND (|BR14| AND |Need Fighter|) ) OR ( |Has Israel| AND (((|BR11| OR |BR12| OR |BR13| OR |BR14|) AND |Need Fighter|) OR (|Need Strike Aircraft| AND (|BR10| OR |BR14+|))) ) )",
             "visible": false
         },
+        
+        {
+            "name": "Plane Missiles Unlocked",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND |License for Missile Usage (Aviation)|",
+            "visible": false
+        },
+        {
+            "name": "Plane Bombs Unlocked",
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(bomb_shuffle_planes)} AND |License for Bomb Usage (Aviation)|",
+            "visible": false
+        },
         {
             "name": "Has Any Bomb",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND |@Bombs|)",
+            "requires": "|Plane Bombs Unlocked| AND |@Bombs|",
             "visible": false
         },
         {
@@ -378,84 +389,84 @@
 
         {
             "name": "ARM",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlDisabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |ARM / Anti-radiation Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |ARM / Anti-radiation Missiles (Aviation)|)"
         },
         {
             "name": "ASM",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlDisabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |ASM / Anti-ship Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |ASM / Anti-ship Missiles (Aviation)|)"
         },
         {
             "name": "AAM",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlDisabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |Air-to-air Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Air-to-air Missiles (Aviation)|)"
         },
         {
             "name": "AGM",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlDisabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |Air-to-ground Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Air-to-ground Missiles (Aviation)|)"
         },
         {
             "name": "Air Missiles",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlDisabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |Regular Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Regular Missiles (Aviation)|)"
         },
 
         {
             "name": "IR_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |IR / Infrared Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |IR / Infrared Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "IOG_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |IOG / Inertial Onboard Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |IOG / Inertial Onboard Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "DL_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |DL / Data Link Guidnace for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |DL / Data Link Guidnace for Missiles (Aviation)|)"
         },
         {
             "name": "GNSS_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |GNSS / Global Navigation Satellite System Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |GNSS / Global Navigation Satellite System Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "SARH_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |SARH / Semi-Active Radar Homing Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |SARH / Semi-Active Radar Homing Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "ARH_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |ARH / Active Radar Homing Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |ARH / Active Radar Homing Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "PRH_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |PRH / Passive Radar Homing Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |PRH / Passive Radar Homing Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "TV_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |TV / Thermal Vision Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |TV / Thermal Vision Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "Laser_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |Laser Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |Laser Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "MCLOS_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Missile Usage (Aviation)| AND |MCLOS / Manual Command to Line Of Sight Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |MCLOS / Manual Command to Line Of Sight Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "IR_Bomb_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(bombe_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Bomb Usage (Aviation)| AND |IR / Infrared Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |IR / Infrared Guidance for Bombs (Aviation)|)"
         },
         {
             "name": "IOG_Bomb_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(bomb_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Bomb Usage (Aviation)| AND |IOG / Inertial Onboard Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |IOG / Inertial Onboard Guidance for Bombs (Aviation)|)"
         },
         {
             "name": "GNSS_Bomb_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(bomb_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Bomb Usage (Aviation)| AND |GNSS / Global Navigation Satellite System Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |GNSS / Global Navigation Satellite System Guidance for Bombs (Aviation)|)"
         },
         {
             "name": "TV_Bomb_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(bomb_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Bomb Usage (Aviation)| AND |TV / Thermal Vision Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |TV / Thermal Vision Guidance for Bombs (Aviation)|)"
         },
         {
             "name": "Laser_Bomb_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(bomb_shuffle_planes)} AND {YamlEnabled(ammo_name_or_guidance)} AND |License for Bomb Usage (Aviation)| AND |Laser Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |Laser Guidance for Bombs (Aviation)|)"
         },
 
         {
