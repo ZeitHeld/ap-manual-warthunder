@@ -389,84 +389,84 @@
 
         {
             "name": "ARM",
-            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |ARM / Anti-radiation Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |ARM / Anti-radiation Missiles (Aviation)|"
         },
         {
             "name": "ASM",
-            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |ASM / Anti-ship Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |ASM / Anti-ship Missiles (Aviation)|"
         },
         {
             "name": "AAM",
-            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Air-to-air Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Air-to-air Missiles (Aviation)|"
         },
         {
             "name": "AGM",
-            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Air-to-ground Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Air-to-ground Missiles (Aviation)|"
         },
         {
             "name": "Air Missiles",
-            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Regular Missiles (Aviation)|)"
+            "requires": "|Plane Missiles Unlocked| AND {YamlDisabled(ammo_name_or_guidance)} AND |Regular Missiles (Aviation)|"
         },
 
         {
             "name": "IR_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |IR / Infrared Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |IR / Infrared Guidance for Missiles (Aviation)|"
         },
         {
             "name": "IOG_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |IOG / Inertial Onboard Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |IOG / Inertial Onboard Guidance for Missiles (Aviation)|"
         },
         {
             "name": "DL_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |DL / Data Link Guidnace for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |DL / Data Link Guidnace for Missiles (Aviation)|"
         },
         {
             "name": "GNSS_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |GNSS / Global Navigation Satellite System Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |GNSS / Global Navigation Satellite System Guidance for Missiles (Aviation)|"
         },
         {
             "name": "SARH_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |SARH / Semi-Active Radar Homing Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |SARH / Semi-Active Radar Homing Guidance for Missiles (Aviation)|"
         },
         {
             "name": "ARH_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |ARH / Active Radar Homing Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |ARH / Active Radar Homing Guidance for Missiles (Aviation)|"
         },
         {
             "name": "PRH_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |PRH / Passive Radar Homing Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |PRH / Passive Radar Homing Guidance for Missiles (Aviation)|"
         },
         {
             "name": "TV_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |TV / Thermal Vision Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |TV / Thermal Vision Guidance for Missiles (Aviation)|"
         },
         {
             "name": "Laser_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |Laser Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |Laser Guidance for Missiles (Aviation)|"
         },
         {
             "name": "MCLOS_Missile_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |MCLOS / Manual Command to Line Of Sight Guidance for Missiles (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Missiles Unlocked| AND |MCLOS / Manual Command to Line Of Sight Guidance for Missiles (Aviation)|"
         },
         {
             "name": "IR_Bomb_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |IR / Infrared Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |IR / Infrared Guidance for Bombs (Aviation)|"
         },
         {
             "name": "IOG_Bomb_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |IOG / Inertial Onboard Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |IOG / Inertial Onboard Guidance for Bombs (Aviation)|"
         },
         {
             "name": "GNSS_Bomb_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |GNSS / Global Navigation Satellite System Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |GNSS / Global Navigation Satellite System Guidance for Bombs (Aviation)|"
         },
         {
             "name": "TV_Bomb_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |TV / Thermal Vision Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |TV / Thermal Vision Guidance for Bombs (Aviation)|"
         },
         {
             "name": "Laser_Bomb_Planes",
-            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |Laser Guidance for Bombs (Aviation)|)"
+            "requires": "{YamlEnabled(ammo_name_or_guidance)} AND |Plane Bombs Unlocked| AND |Laser Guidance for Bombs (Aviation)|"
         },
 
         {
