@@ -803,7 +803,7 @@
             "sort-key": "row-4-1-2"
         },
         {
-            "name": "Anti-radiation Missiles / ARM (Aviation)",
+            "name": "ARM / Anti-radiation Missiles (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
@@ -816,7 +816,7 @@
             "sort-key": "row-4-1-3"
         },
         {
-            "name": "Anti-ship Missiles / ASM (Aviation)",
+            "name": "ASM / Anti-ship Missiles (Aviation)",
             "count": 1,
             "category": [
                 "Ammunition",
@@ -1076,6 +1076,84 @@
             "sort-key": "row-4-3-8"
         },
         {
+            "name": "MCLOS / Manual Command to Line Of Sight Guidance for Missiles (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Missiles",
+                "Aviation",
+                "Ammo By Guidance"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-9"
+        },
+        {
+            "name": "IR / Infrared Guidance for Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation",
+                "Ammo By Guidance"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-0"
+        },
+        {
+            "name": "IOG / Inertial Onboard Guidance for Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation",
+                "Ammo By Guidance"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-1"
+        },
+        {
+            "name": "GNSS / Global Navigation Satellite System Guidance for Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation",
+                "Ammo By Guidance"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-3"
+        },
+        {
+            "name": "TV / Thermal Vision Guidance for Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation",
+                "Ammo By Guidance"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-7"
+        },
+        {
+            "name": "Laser Guidance for Bombs (Aviation)",
+            "count": 1,
+            "category": [
+                "Ammunition",
+                "Bombs",
+                "Aviation",
+                "Ammo By Guidance"
+            ],
+            "progression": true,
+            "useful": true,
+            "sort-key": "row-4-3-8"
+        },
+        {
             "name": "Targeting Pods (Aviation)",
             "count": 1,
             "category": [
@@ -1153,6 +1231,26 @@
             "sort-key": "row-5-2-2"
         },
         {
+            "name": "License for Missile Usage (Aviation)",
+            "count": 1,
+            "category": [
+                "Ability",
+                "License"
+            ],
+            "progression": true,
+            "sort-key": "row-6-0-1"
+        },
+        {
+            "name": "License for Bomb Usage (Aviation)",
+            "count": 1,
+            "category": [
+                "Ability",
+                "License"
+            ],
+            "progression": true,
+            "sort-key": "row-6-0-2"
+        },
+        {
             "name": "Mission Ticket",
             "count": 1,
             "category": [
@@ -1169,7 +1267,7 @@
                 "Ticket"
             ],
             "progression": true,
-            "sort-key": "row-10-1"
+            "sort-key": "row-10-2"
         },
         {
             "name": "Disable Motor Trap",

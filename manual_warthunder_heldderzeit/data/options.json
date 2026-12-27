@@ -268,7 +268,7 @@
             "default": false,
             "group": "Randomization Options"
         },
-        "missile_shuffle":{
+        "missile_shuffle_planes":{
             "display_name": "Shuffle Missiles (Aviation)",
             "description": [
                 "WIP - Aviation only - NEEDS AMMO SHUFFLE",
@@ -285,7 +285,7 @@
             "default": false,
             "group": "Randomization Options"
         },
-        "bomb_shuffle":{
+        "bomb_shuffle_planes":{
             "display_name": "Shuffle Bombs (Aviation)",
             "description": [
                 "WIP - Aviation only - NEEDS AMMO SHUFFLE",
