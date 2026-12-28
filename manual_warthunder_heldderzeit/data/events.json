@@ -48,32 +48,32 @@
         },
         {
             "name": "BR10",
-            "requires": "(|BR 10.X| OR |Progressive BR:10|) AND |Chaff| AND |AAM| AND (|IR_Missile_Planes| OR |TV_Missile_Planes|)",
+            "requires": "(|BR 10.X| OR |Progressive BR:10|) AND |Chaff| AND (|AAM| OR (|IR_Missile_Planes| OR |TV_Missile_Planes|))",
             "visible": false
         },
         {
             "name": "BR11",
-            "requires": "(|BR 11.X| OR |Progressive BR:11|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND (|IR_Missile_Planes| OR |TV_Missile_Planes|)",
+            "requires": "(|BR 11.X| OR |Progressive BR:11|) AND |Chaff| AND ((|AAM| OR |Air Missiles|) OR (|IR_Missile_Planes| OR |TV_Missile_Planes|))",
             "visible": false
         },
         {
             "name": "BR12",
-            "requires": "(|BR 12.X| OR |Progressive BR:12|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND (|IR_Missile_Planes| OR |TV_Missile_Planes|)",
+            "requires": "(|BR 12.X| OR |Progressive BR:12|) AND |Chaff| AND ((|AAM| OR |Air Missiles|) OR (|IR_Missile_Planes| OR |TV_Missile_Planes|))",
             "visible": false
         },
         {
             "name": "BR13",
-            "requires": "(|BR 13.X| OR |Progressive BR:13|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND (|IR_Missile_Planes| OR |TV_Missile_Planes|)",
+            "requires": "(|BR 13.X| OR |Progressive BR:13|) AND |Chaff| AND ((|AAM| OR |Air Missiles|) OR (|IR_Missile_Planes| OR |TV_Missile_Planes|))",
             "visible": false
         },
         {
             "name": "BR14",
-            "requires": "(|BR 14.X| OR |Progressive BR:14|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND |ARM| AND (|IR_Missile_Planes| OR |TV_Missile_Planes|)",
+            "requires": "(|BR 14.X| OR |Progressive BR:14|) AND |Chaff| AND ((|AAM| OR |Air Missiles|) OR (|IR_Missile_Planes| OR |TV_Missile_Planes|))",
             "visible": false
         },
         {
             "name": "BR15",
-            "requires": "(|BR 15.X| OR |Progressive BR:15|) AND |Chaff| AND (|AAM| OR |Air Missiles|) AND |ARM| AND (|IR_Missile_Planes| OR |TV_Missile_Planes|)",
+            "requires": "(|BR 15.X| OR |Progressive BR:15|) AND |Chaff| AND ((|AAM| OR |Air Missiles|) OR (|IR_Missile_Planes| OR |TV_Missile_Planes|))",
             "visible": false
         },
 
