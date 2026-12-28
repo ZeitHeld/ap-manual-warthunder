@@ -111,11 +111,11 @@
         "hidden": true
     },
     "Bombs": {
-        "yaml_option": ["ammo_shuffle", "bomb_shuffle"],
+        "yaml_option": ["ammo_shuffle", "bomb_shuffle_planes"],
         "hidden": true
     },
     "Missiles": {
-        "yaml_option": ["ammo_shuffle", "missile_shuffle"],
+        "yaml_option": ["ammo_shuffle", "missile_shuffle_planes"],
         "hidden": true
     },
     "Ability": {
@@ -173,5 +173,13 @@
     "Ammo By Guidance": {
         "hidden": true,
         "yaml_option": ["ammo_name_or_guidance"]
+    },
+    "Plane Missile License": {
+        "hidden": true,
+        "yaml_option": ["ammo_shuffle", "missile_shuffle_planes"]
+    },
+    "Plane Bomb License": {
+        "hidden": true,
+        "yaml_option": ["ammo_shuffle", "bomb_shuffle_planes"]
     }
 }

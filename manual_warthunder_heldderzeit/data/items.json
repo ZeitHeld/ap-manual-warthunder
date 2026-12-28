@@ -1235,7 +1235,8 @@
             "count": 1,
             "category": [
                 "Ability",
-                "License"
+                "License",
+                "Plane Missile License"
             ],
             "progression": true,
             "sort-key": "row-6-0-1"
@@ -1245,7 +1246,8 @@
             "count": 1,
             "category": [
                 "Ability",
-                "License"
+                "License",
+                "Plane Bomb License"
             ],
             "progression": true,
             "sort-key": "row-6-0-2"
