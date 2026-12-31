@@ -418,7 +418,7 @@
         },
         {
             "name": "DL_Missile_Planes",
-            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_name_or_guidance)} AND |Got Plane Missiles License| AND |DL / Data Link Guidnace for Missiles (Aviation)|)"
+            "requires": "{YamlDisabled(ammo_shuffle)} OR ({YamlEnabled(ammo_name_or_guidance)} AND |Got Plane Missiles License| AND |DL / Data Link Guidance for Missiles (Aviation)|)"
         },
         {
             "name": "GNSS_Missile_Planes",
