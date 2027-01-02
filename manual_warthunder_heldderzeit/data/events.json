@@ -363,7 +363,7 @@
         
         {
             "name": "Got Plane Missiles License",
-            "requires": "{YamlEnabled(missile_shuffle_planes)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND |License for Missile Usage (Aviation)|)",
+            "requires": "{YamlDisabled(missile_shuffle_planes)} OR ({YamlEnabled(ammo_shuffle)} AND {YamlEnabled(missile_shuffle_planes)} AND |License for Missile Usage (Aviation)|)",
             "visible": false
         },
         {
